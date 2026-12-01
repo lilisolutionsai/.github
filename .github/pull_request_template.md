@@ -52,14 +52,39 @@ What you ran and what you saw, so a reviewer can repeat it:
 If you could not test something, say what and why. "Not tested" is an honest answer; a silent gap is not.
 -->
 
-## Risk and rollback
+## Risk
 
-<!--
-- What could break, and who would notice (users, other services, other teams)?
-- Does it need a redeploy, a migration, a release tag or a manual step after merge? List them in order.
-- How do we undo it? "Revert this PR" is fine if that is enough. Say so if data written after the
-  deploy, or a resource created by it, would not be undone by a revert.
--->
+<!-- What could break, and who would notice (users, other services, other teams)? -->
+
+## Infrastructure and Deployment Impact
+
+<!-- Fill every line. Write "None" where nothing changes, and name things, never values: say where a secret lives, not what it is. -->
+
+- **Affected environments:**
+- **Affected infrastructure resources:**
+- **Configuration changes:**
+- **Environment variables:**
+- **Secret management changes:**
+- **Expected downtime:**
+- **Deployment dependencies:**
+
+## Deployment Plan
+
+<!-- Describe the deployment sequence and any prerequisites.
+Mark N/A if no deployment is required. -->
+
+1.
+2.
+3.
+
+## Rollback Plan
+
+<!-- Describe how to safely revert the changes if deployment fails.
+Include database and infrastructure recovery where applicable. -->
+
+1.
+2.
+3.
 
 ## Screenshots or output (delete if not relevant)
 
@@ -83,7 +108,7 @@ If you could not test something, say what and why. "Not tested" is an honest ans
 
 ### Infrastructure or deployment (delete this section if the PR touches none)
 
-- [ ] Every cloud resource this creates, changes or deletes is listed in **What changed**, with its project and environment.
+- [ ] Every cloud resource this creates, changes or deletes is listed in **Infrastructure and Deployment Impact**, with its project and environment.
 - [ ] The plan shows only the changes described above: no unexpected destroys or replacements.
 - [ ] IAM changes grant the least access the job needs, and are bound to groups or service accounts rather than individuals where possible.
-- [ ] **Risk and rollback** says whether it needs a redeploy or release, and how to roll it back.
+- [ ] **Deployment Plan** and **Rollback Plan** are filled in, including any redeploy, release tag or manual step.
