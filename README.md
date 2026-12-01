@@ -12,6 +12,7 @@ public `.github` repository — keep it free of anything not meant to be world-r
 - `.github/ISSUE_TEMPLATE/automation-handoff.yml` — the Automation Handoff issue form (handoff standard v0.2).
 - `.github/ISSUE_TEMPLATE/config.yml` — disables blank issues so requests go through the form.
 - `.github/pull_request_template.md` — the default pull request description.
+- `.github/CODEOWNERS` — lili-ops reviews every change to this repository (this repo only; not inherited).
 
 A repository that adds its own `.github/ISSUE_TEMPLATE/` folder overrides these defaults entirely.
 Likewise, a repository with its own `pull_request_template.md` (in `.github/`, the root or `docs/`)

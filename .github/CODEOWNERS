@@ -1,0 +1,3 @@
+# The org-wide defaults here (issue forms, the PR template) shape how every repo's requests and reviews are written,
+# so lili-ops approves every change. This file covers this repository only: CODEOWNERS is never inherited by others.
+* @lilisolutionsai/lili-ops
